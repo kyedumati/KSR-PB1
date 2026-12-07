@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | KSR Store</title>
+  <script type="module" src="js/cart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="products.html">KSR Store</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cart.html" aria-current="page">Cart (<span class="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Cart</h1>
+    <p id="cart-message" class="result-count">Loading cart...</p>
+    <section id="cart-list" class="cart-list" aria-live="polite"></section>
+    <p class="cart-total" id="cart-total"></p>
+    <button type="button" id="place-order" class="place-order" hidden>Place order</button>
+  </main>
+
+  <footer class="site-footer">
+    <p>Need help? <a href="mailto:support@example.com">support@example.com</a></p>
+    <p><small>&copy; 2026 KSR Store · Hyderabad</small></p>
+  </footer>
+</body>
+</html>

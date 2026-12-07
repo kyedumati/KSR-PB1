@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "cwd": "${fileDirname}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "FastAPI: Acme HR (backend_fastapi)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+      "module": "uvicorn",
+      "args": ["main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/PROJECTS/ACME_HR/backend_fastapi",
+      "jinja": true,
+      "justMyCode": true
+    },
+    {
+      "name": "FastAPI: Acme HR (api)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}/PROJECTS/ACME_HR/api",
+      "jinja": true,
+      "justMyCode": true
+    }
+  ]
+}

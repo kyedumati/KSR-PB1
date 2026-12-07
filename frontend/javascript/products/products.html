@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="site-header">
-    <a href="index.html"><img src="images/logo.svg" alt="KSR Store home" width="160" height="40"></a>
+    <a class="logo" href="products.html">KSR Store</a>
     <nav>
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -22,6 +22,21 @@
 
   <main>
     <h1>All products</h1>
+    <form id="search-form" class="toolbar" role="search">
+      <label class="visually-hidden" for="search">Search products</label>
+      <input type="search" id="search" placeholder="Search products or brands (press /)">
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="">All categories</option>
+      </select>
+      <label for="sort">Sort</label>
+      <select id="sort">
+        <option value="relevance">Relevance</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="rating">Top rated</option>
+      </select>
+    </form>
     <p id="result-count" class="result-count">Loading products...</p>
     <section id="product-grid" class="product-grid" aria-live="polite"></section>
   </main>
