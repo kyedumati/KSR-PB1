@@ -1,0 +1,12 @@
+.site-footer {
+  margin-top: auto;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  background: #0f3d42;
+  color: #c9dde1;
+  border-top: 1px solid #0a2f33;
+}
+
+.site-footer p {
+  font-size: 0.9rem;
+}

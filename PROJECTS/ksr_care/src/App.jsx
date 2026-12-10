@@ -4,6 +4,8 @@ import Hero from './components/Hero';
 import Header from './components/Header';
 import DoctorCard from './components/DoctorCard';
 import Footer from './components/Footer';
+import doctors from './data/doctors';
+import DoctorList from './components/DoctorList';
 
 
 
@@ -19,9 +21,7 @@ function App() { // it is a component its alwywas starts with capital letter
               <div className='section-head'>
                   <h2>These are our available doctors</h2>
               </div>
-              <DoctorCard name="Dr. Asha Rao" specialty="Cardialogist" qualification="MBBS, MD 14 years of experience" fee="$200"/>
-              <DoctorCard name="Dr. Tarak" specialty="physiscian" qualification="MBBS  12 years of experience" fee="$49"/>
-              <DoctorCard name="Dr. Ram" specialty="Opthomologist" qualification="MBBS, MD 4 years of experience" fee="$99"/>
+              <DoctorList doctors={doctors}/>
             </section>
 
           </main>
